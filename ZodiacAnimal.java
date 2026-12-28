@@ -1,0 +1,77 @@
+package conditions;
+
+import java.util.Scanner;
+
+public class ZodiacAnimal {
+public static void main(String[] args)
+
+  {
+
+      int year,Year;
+
+      Scanner input= new Scanner(System.in);
+
+      System.out.println("Enter year");
+
+      year=input.nextInt();
+
+      Year=year%12;
+
+      switch(Year)
+
+      {
+
+          case 0:
+
+        System.out.println("monkey");break;
+
+        case 1:
+
+        System.out.println("rooster");break;
+
+        case 2:
+
+        System.out.println("dog");break;
+
+        case 3:
+
+        System.out.println("Pig");break;
+
+        case 4:
+
+        System.out.println("Rat");break;
+
+        case 5:
+
+        System.out.println("Ox");break;
+
+        case 6:
+
+        System.out.println("Tiger");break;
+
+        case 7:
+
+        System.out.println("Rabbit");break;
+
+        case 8:
+
+        System.out.println("Dragon");break;
+
+        case 9:
+
+        System.out.println("Snake");break;
+
+        case 10:
+
+        System.out.println("Horse");break;
+
+        case 11:
+
+        System.out.println("Sheep");break;
+
+    default:System.out.println("Invalid");break;
+
+    }
+
+}
+}
